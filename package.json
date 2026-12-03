@@ -93,6 +93,6 @@
     "eslint-plugin-sonarjs/typescript": "5.9.3",
     "pg": "8.20.0",
     "@azure/monitor-opentelemetry/@opentelemetry/instrumentation-http": "0.301.2",
-    "@prisma/config/effect": "3.22.5"
+    "@prisma/config/effect": "3.22.6"
   }
 }
